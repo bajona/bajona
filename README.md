@@ -19,7 +19,8 @@ TypeScript · JavaScript · React · Next.js · Node.js · NestJS · PostgreSQL 
 
 ## 💼 Trajetória
 - **Fundador/Desenvolvedor Full Stack** no Fisco.dev (Bajona Labs)
-- **Analista de Suporte Computacional** na BR Conecta desde 2023
+- **Analista de Suporte e Desenvolvimento** na Quadria Tecnologia para Varejo desde 2024
+- Antes: Analista de Suporte N2 na BR Conecta (2023–2024)
 - Cursando **Análise e Desenvolvimento de Sistemas** no IFSP (conclusão 2026)
 - Inglês intermediário · São Paulo/SP (Zona Leste) · aberto a home office ou híbrido
 
