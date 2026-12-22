@@ -1,41 +1,28 @@
-### Hello World! 👋
+# Paulo Henrique Bajona
 
-I’m Paulo, tech enthusiast and programming student.
+**Fundador e Desenvolvedor Full Stack** — construo produtos SaaS de ponta a ponta, do banco de dados à interface.
 
-- 🔭 I currently work as technical support at a networking company
-- 🌱 I’m currently studying Software Analysis and Development.
-<br>
+## 🚀 Fisco.dev — [fisco.dev](https://fisco.dev)
+Plataforma que baixa XMLs fiscais direto da SEFAZ e do Ambiente Nacional, sem caça a arquivo:
+- Captura de **NF-e, NFC-e, CT-e e NFS-e** por empresa e período, com **certificado A1 em nuvem**
+- **Manifestação do destinatário**, auditoria de falhas de numeração e inutilização
+- Exportação em **ZIP e Excel**, **SPED Fiscal** e ferramentas gratuitas (XML→PDF, raio-X do XML, validador em lote)
+- Stack: **Next.js, NestJS, TypeScript, PostgreSQL/Supabase**
 
-#### ⚙️ Some Tecnologies I Know:
-<div>
-   <img align="center" alt="bajona-C" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg">
-  <img align="center" alt="bajona-C#" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg">
-  <img align="center" alt="bajona-Dart" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dart/dart-original.svg">
-  <img align="center" alt="bajona-Flutter" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flutter/flutter-original.svg">
-  <img align="center" alt="bajona-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="bajona-React" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
-  <img align="center" alt="bajona-Java" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg">
-  <img align="center" alt="bajona-TypeScript" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg">
-  <img align="center" alt="bajona-Bootstrap" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-original.svg">
-  <img align="center" alt="bajona-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="bajona-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
- </div>
+> Seus XMLs, sem caça.
 
+## 🤖 Procelytics
+SaaS de análise de tickets com IA — Next.js, Supabase, Stripe e Tailwind.
 
+## 🛠️ Stack
+TypeScript · JavaScript · React · Next.js · Node.js · NestJS · PostgreSQL · Supabase · APIs REST · Tailwind CSS · Git/GitHub · Vercel
 
-<div align="center"><br>
-<a href="https://github.com/bajona">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=bajona&show_icons=true&theme=dark&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bajona&layout=compact&langs_count=10&theme=dark"/>
+## 💼 Trajetória
+- **Fundador/Desenvolvedor Full Stack** no Fisco.dev (Bajona Labs)
+- **Analista de Suporte Computacional** na BR Conecta desde 2023
+- Cursando **Análise e Desenvolvimento de Sistemas** no IFSP (conclusão 2026)
+- Inglês intermediário · São Paulo/SP (Zona Leste) · aberto a home office ou híbrido
 
-
-</div>
- <div align="center">
-  <h2>🐍 My contributions! 🐍</h2>
-  <img alt="snake eating my contributions" src="https://raw.githubusercontent.com/bajona/bajona/output/github-contribution-grid-snake.svg" />
-</div>
-
-</div>
-
-
-
+## 📫 Contato
+- LinkedIn: [linkedin.com/in/paulo-bajona](https://linkedin.com/in/paulo-bajona)
+- E-mail: bajonasantossp@gmail.com
