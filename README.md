@@ -14,6 +14,9 @@ Plataforma que baixa XMLs fiscais direto da SEFAZ e do Ambiente Nacional, sem ca
 ## 🤖 Procelytics
 SaaS de análise de tickets com IA — Next.js, Supabase, Stripe e Tailwind.
 
+## 💬 Recepção — [recepcao.app.br](https://recepcao.app.br)
+Atendente de IA no WhatsApp e Instagram para pequenos negócios de serviço: responde, agenda/remarca, confirma presença, faz follow-up e cobra — com painel para o dono assumir a conversa quando quiser. SaaS lançado com pricing modular, billing recorrente e integrações oficiais Meta (WhatsApp Business/Instagram).
+
 ## 🛠️ Stack
 TypeScript · JavaScript · React · Next.js · Node.js · NestJS · PostgreSQL · Supabase · APIs REST · Tailwind CSS · Git/GitHub · Vercel
 
